@@ -1,0 +1,9 @@
+# Lista med jobbsidor att skrapa
+# En URL per rad – rader som börjar med # ignoreras
+
+# Exempel på svenska jobbsidor:
+# https://www.ikea.com/se/sv/this-is-ikea/jobs/
+# https://careers.spotify.com/jobs
+# https://www.volvo.com/group/global/en-en/jobs-and-career.html
+
+# Lägg till dina URL:er här:
